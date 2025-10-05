@@ -71,10 +71,10 @@
 // WIFI_CALI_VERSION must be consistent with the version field in "/vendor/firmware/"
 // After updating the parameters, it must be modified at the same time.
 #define WIFI_CALI_VERSION   (16)
-#define WIFI_CALI_FILENAME  "w2l/aml_wifi_rf.txt"
+#define WIFI_CALI_FILENAME  "aml/aml_w2l_wifi_rf.txt"
 #define WIFI_COUNTRY_PWR_LIMIT_VERSION  (1)
 //#define WIFI_COUNTRY_PWR_LIMIT "w2l/aml_country_pwr_limit.txt"
-#define WIFI_COUNTRY_PWR_LIMIT     "w2l/aml_country_pwr_limit.txt"
+#define WIFI_COUNTRY_PWR_LIMIT     "aml/aml_w2l_country_pwr_limit.txt"
 
 
 #define STRUCT_BUFF_LEN   252

@@ -21,15 +21,15 @@
 
 #include "chip_intf_reg.h"
 
-#define AML_CONFIG_FW_NAME             "w2l/aml_settings.ini"
-#define AML_PHY_CONFIG_TRD_NAME        "w2l/aml_trident.ini"
-#define AML_PHY_CONFIG_KARST_NAME      "w2l/aml_karst.ini"
+#define AML_CONFIG_FW_NAME             "aml/aml_w2l_settings.ini"
+#define AML_PHY_CONFIG_TRD_NAME        "aml/aml_w2l_trident.ini"
+#define AML_PHY_CONFIG_KARST_NAME      "aml/aml_w2l_karst.ini"
 
 //change version when update agcram configuration
-#define AML_AGC_FW_NAME                "w2l/agcram_ind_20230223.bin"
+#define AML_AGC_FW_NAME                "aml/w2l_agcram_ind_20230223.bin"
 
-#define AML_LDPC_RAM_NAME              "ldpcram.bin"
-#define AML_CATAXIA_FW_NAME            "cataxia.fw"
+#define AML_LDPC_RAM_NAME              "aml/w2l_ldpcram.bin"
+#define AML_CATAXIA_FW_NAME            "aml/w2l_cataxia.fw"
 #ifdef CONFIG_AML_SOFTMAC
 #define AML_MAC_FW_BASE_NAME           "lmacfw"
 #elif defined CONFIG_AML_FULLMAC
@@ -43,12 +43,12 @@
 #else
 #define AML_MAC_FW_NAME  AML_MAC_FW_BASE_NAME".ihex"
 #define AML_MAC_FW_NAME2 AML_MAC_FW_BASE_NAME".bin"
-#define AML_MAC_FW_SDIO "w2l/wifi_w2l_fw_sdio.bin"
-#define AML_MAC_FW_USB "w2l/wifi_w2l_fw_usb.bin"
-#define AML_MAC_FW_PCIE "w2l/wifi_w2l_fw_pcie.bin"
+#define AML_MAC_FW_SDIO "aml/wifi_w2l_fw_sdio.bin"
+#define AML_MAC_FW_USB "aml/wifi_w2l_fw_usb.bin"
+#define AML_MAC_FW_PCIE "aml/wifi_w2l_fw_pcie.bin"
 #endif
 
-#define AML_FCU_FW_NAME                "fcuram.bin"
+#define AML_FCU_FW_NAME                "w2l_fcuram.bin"
 #define UBUNTU_PC_VERSION   0xA1B2C3D4  // indicate ubuntu pc + w2
 #define UBUNTU_SYNC_PATTERN 0x4D3C2B1A
 #define UBUNTU_SYNC_ADDR    0x00a10018
